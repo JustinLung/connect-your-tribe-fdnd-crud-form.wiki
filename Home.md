@@ -7,5 +7,5 @@
 - [✨ Testen]()
 
 🧭 Navigeer door deze repository heen.
-- [💻 Code](hhttps://github.com/JustinLung/connect-your-tribe-fdnd-crud-form)
+- [💻 Code](https://github.com/JustinLung/connect-your-tribe-fdnd-crud-form)
 - [🛑 Issues](https://github.com/JustinLung/connect-your-tribe-fdnd-crud-form/issues)
