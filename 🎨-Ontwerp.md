@@ -8,6 +8,6 @@ Tijdens de ontwerpfase, heb ik met behulp van pen & papier een schets gemaakt vo
 
 <img src="https://github.com/JustinLung/connect-your-tribe-fdnd-crud-form/blob/main/docs/figma-schets.png?raw=true" alt="Figma Design" width=800/>
 
-(🗿 Figma Link)[https://www.figma.com/file/vrE1qDB1b2bLRjde6AZwYI/FDND---CRUD-FORM?node-id=0%3A1]
+[🗿 Figma Link](https://www.figma.com/file/vrE1qDB1b2bLRjde6AZwYI/FDND---CRUD-FORM?node-id=0%3A1)
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
