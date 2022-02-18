@@ -2,8 +2,10 @@ Tijdens de ontwerpfase, heb ik met behulp van pen & papier een schets gemaakt vo
 
 ## ✍️ Pen & papier schets
 
-<img src="https://github.com/JustinLung/connect-your-tribe-fdnd-crud-form/blob/main/docs/schets-crud-form.png?raw=true" width=400 alt="papieren schets"/>
+<img src="https://github.com/JustinLung/connect-your-tribe-fdnd-crud-form/blob/main/docs/schets-crud-form.png?raw=true" width=400 alt="Papieren Schets"/>
 
 ## 🦿 Figma
+
+<img src="https://github.com/JustinLung/connect-your-tribe-fdnd-crud-form/blob/main/docs/figma-schets.png?raw=true" alt="Figma Design" width=400/>
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
